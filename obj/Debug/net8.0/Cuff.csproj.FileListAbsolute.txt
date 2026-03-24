@@ -1,0 +1,17 @@
+/home/cuff/Cuff/bin/Debug/net8.0/Cuff
+/home/cuff/Cuff/bin/Debug/net8.0/Cuff.deps.json
+/home/cuff/Cuff/bin/Debug/net8.0/Cuff.runtimeconfig.json
+/home/cuff/Cuff/bin/Debug/net8.0/Cuff.dll
+/home/cuff/Cuff/bin/Debug/net8.0/Cuff.pdb
+/home/cuff/Cuff/bin/Debug/net8.0/System.Device.Gpio.dll
+/home/cuff/Cuff/obj/Debug/net8.0/Cuff.csproj.AssemblyReference.cache
+/home/cuff/Cuff/obj/Debug/net8.0/Cuff.GeneratedMSBuildEditorConfig.editorconfig
+/home/cuff/Cuff/obj/Debug/net8.0/Cuff.AssemblyInfoInputs.cache
+/home/cuff/Cuff/obj/Debug/net8.0/Cuff.AssemblyInfo.cs
+/home/cuff/Cuff/obj/Debug/net8.0/Cuff.csproj.CoreCompileInputs.cache
+/home/cuff/Cuff/obj/Debug/net8.0/Cuff.csproj.Up2Date
+/home/cuff/Cuff/obj/Debug/net8.0/Cuff.dll
+/home/cuff/Cuff/obj/Debug/net8.0/refint/Cuff.dll
+/home/cuff/Cuff/obj/Debug/net8.0/Cuff.pdb
+/home/cuff/Cuff/obj/Debug/net8.0/Cuff.genruntimeconfig.cache
+/home/cuff/Cuff/obj/Debug/net8.0/ref/Cuff.dll
